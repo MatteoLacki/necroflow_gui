@@ -1,6 +1,6 @@
 # necroflow_gui
 
-Local Python GUI for selecting and running `necroflow` pipeline targets.
+Local Python GUI for selecting and running [`necroflow`](https://github.com/MatteoLacki/necroflow) pipeline targets.
 
 The first version is deliberately Python-only: it serves HTML with the standard library HTTP server and renders the pipeline graph as clickable SVG.
 
